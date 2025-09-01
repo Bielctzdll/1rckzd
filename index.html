@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iR1CK - Ultimate System Optimizer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Inicial -->
+    <div class="initial-loading" id="initialLoading">
+        <div class="loading-container">
+            <div class="loading-logo">
+                <i class="fas fa-rocket"></i>
+                <span>iR1CK</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+            <div class="loading-text" id="loadingText">Carregando...</div>
+            <div class="loading-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading de Download -->
+    <div class="download-loading" id="downloadLoading">
+        <div class="download-loading-content">
+            <div class="download-loading-icon">
+                <i class="fas fa-download"></i>
+            </div>
+            <div class="download-loading-text">Preparando Download...</div>
+            <div class="download-loading-bar">
+                <div class="download-loading-progress" id="downloadProgress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo" id="logoBtn">
+                <i class="fas fa-rocket"></i>
+                <span>iR1CK</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#downloads">Downloads</a>
+            </nav>
+            <div class="discord-btn">
+                <i class="fab fa-discord"></i>
+                <span>Join Discord</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="hero-main">iR1CK</span>
+                            <span class="hero-sub">Ultimate System Optimizer</span>
+                        </h1>
+                        <p class="hero-description">
+                            O mais avançado otimizador de sistema do mercado. 
+                            Desenvolvido para maximizar o desempenho do seu computador 
+                            com segurança e eficiência incomparáveis.
+                        </p>
+                        <div class="hero-features">
+                            <div class="feature">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>100% Seguro</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bolt"></i>
+                                <span>Otimização Rápida</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Performance Garantida</span>
+                            </div>
+                        </div>
+                        <div class="hero-cta">
+                            <a href="#downloads" class="cta-btn" id="downloadNowBtn">
+                                <i class="fas fa-download"></i>
+                                <span>Baixar Agora</span>
+                            </a>
+                            <button class="learn-more-btn" id="demoBtn">
+                                <i class="fas fa-play"></i>
+                                <span>Ver Demonstração</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-image">
+                            <img src="image.png" alt="iR1CK Interface">
+                        </div>
+                        <div class="floating-elements">
+                            <div class="floating-card">
+                                <i class="fas fa-cpu"></i>
+                                <span>CPU Otimizado</span>
+                            </div>
+                            <div class="floating-card">
+                                <i class="fas fa-memory"></i>
+                                <span>RAM Limpa</span>
+                            </div>
+                            <div class="floating-card">
+                                <i class="fas fa-hdd"></i>
+                                <span>Disco Organizado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Downloads Section -->
+        <section id="downloads" class="section">
+            <h2 class="section-title">Downloads</h2>
+            <div class="downloads-grid">
+                <div class="download-card">
+                    <div class="card-header">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>iR1CK V2</h3>
+                    </div>
+                    <div class="card-thumbnail" id="thumbnailBtn">
+                        <img src="image.png" alt="iR1CK V2 Thumbnail">
+                    </div>
+                    <div class="card-content">
+                        <p class="card-description">
+                            Ultimate System Optimizer - Versão 2.0.25
+                        </p>
+                        <div class="card-info">
+                            <div class="info-item">
+                                <span class="label">Status:</span>
+                                <span class="status safe">Safe</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Updated:</span>
+                                <span class="update-time">Today</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="download-btn" id="downloadBtn" data-url="https://download1322.mediafire.com/dm1b6mcjjihgodCgEirDi72BU1No-JeiOeI95LX_p73SzvUlaUjFA8Po4DpHFFeZ6k9xHHnZPNHu5v9xOlGcUOJWir9CZt5hxqpeTLyz1r0bQJuXD6Z44VRoz_xqQYR1c-tR7HTFTF4WU8jsqJyy84Zki_fochC7Y6ZZ_sCZOfZ37Os/h4f3uivicclt5xn/IR1CK+P4CK+v2.rar">
+                        <i class="fas fa-download"></i>
+                        <span>Download</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal de Demonstração -->
+    <div class="demo-modal" id="demoModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">
+                    <i class="fas fa-play-circle"></i>
+                    <h3>Demonstração iR1CK</h3>
+                </div>
+                <button class="close-btn" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="video-container">
+                    <video id="demoVideo" controls>
+                        <source src="2025-08-31 23-03-31.mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                    <div class="video-overlay" id="videoOverlay">
+                        <div class="play-button" id="playButton">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div class="video-info">
+                            <h4>iR1CK Ultimate System Optimizer</h4>
+                            <p>Veja como o iR1CK pode transformar o desempenho do seu computador</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-controls">
+                    <div class="quality-selector">
+                        <label for="qualitySelect">Qualidade:</label>
+                        <select id="qualitySelect">
+                            <option value="auto">Automático</option>
+                            <option value="4k">4K (2160p)</option>
+                            <option value="2k">2K (1440p)</option>
+                            <option value="1080p">1080p</option>
+                            <option value="720p">720p</option>
+                            <option value="480p">480p</option>
+                            <option value="360p">360p</option>
+                        </select>
+                    </div>
+                    <div class="video-stats">
+                        <div class="stat">
+                            <i class="fas fa-clock"></i>
+                            <span id="videoDuration">00:00</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-expand"></i>
+                            <span id="videoResolution">1920x1080</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-description">
+                    <h4>Descrição</h4>
+                    <p>Esta demonstração mostra as principais funcionalidades do iR1CK Ultimate System Optimizer:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Otimização automática do sistema</li>
+                        <li><i class="fas fa-check"></i> Limpeza de arquivos temporários</li>
+                        <li><i class="fas fa-check"></i> Melhoria no desempenho do CPU</li>
+                        <li><i class="fas fa-check"></i> Otimização da memória RAM</li>
+                        <li><i class="fas fa-check"></i> Interface intuitiva e moderna</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Thumbnail Ampliada -->
+    <div class="thumbnail-modal" id="thumbnailModal">
+        <div class="thumbnail-modal-content">
+            <button class="thumbnail-close-btn" id="thumbnailCloseBtn">
+                <i class="fas fa-times"></i>
+            </button>
+            <img src="image.png" alt="iR1CK V2 Thumbnail Ampliada" id="thumbnailModalImg">
+        </div>
+    </div>
+
+    <!-- Modal de Discord -->
+    <div class="discord-modal" id="discordModal">
+        <div class="discord-modal-content">
+            <div class="discord-modal-header">
+                <div class="discord-icon">
+                    <i class="fab fa-discord"></i>
+                </div>
+                <button class="discord-close-btn" id="discordCloseBtn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="discord-modal-body">
+                <div class="discord-message">
+                    <h3>Servidor em Preparação</h3>
+                    <p>Nosso servidor Discord ainda está sendo preparado com muito carinho!</p>
+                    <div class="developers">
+                        <div class="developer">
+                            <div class="dev-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="dev-info">
+                                <span class="dev-name">r1ck</span>
+                                <span class="dev-role">Desenvolvedor</span>
+                            </div>
+                        </div>
+                        <div class="developer">
+                            <div class="dev-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="dev-info">
+                                <span class="dev-name">biel</span>
+                                <span class="dev-role">Desenvolvedor</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="discord-status">
+                        <div class="status-indicator">
+                            <div class="status-dot"></div>
+                            <span>Em desenvolvimento</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                    <div class="discord-features">
+                        <h4>O que está sendo preparado:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Canais organizados</li>
+                            <li><i class="fas fa-check"></i> Sistema de cargos</li>
+                            <li><i class="fas fa-check"></i> Bots personalizados</li>
+                            <li><i class="fas fa-check"></i> Comunidade ativa</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
